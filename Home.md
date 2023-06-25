@@ -1,8 +1,10 @@
 Welcome to the GTOC12 wiki!
 
-###  TODO
+# Plan of Attack
 
-# Paul
+#  TODO
+
+## Paul
 - [x] Shooting method using Keplerian dynamics
 - [ ] Add flyby after hitting planet
 - [x] Plot asteroid paths
@@ -11,12 +13,12 @@ Welcome to the GTOC12 wiki!
   - [ ] Minimize relative speed at impact
   - [ ] Add optimization of depart/arrive time 
 
-# Nick
+## Nick
 - [ ] Develop optimal control model for low-thrust arcs
 - [ ] Use optimal control model/low thrust to rendezvous with asteroid
 - [ ] 
 
-# Jeff
+## Jeff
 - [ ] Check flyby model vs. GTOC reference model
 
 # Someone (please)
