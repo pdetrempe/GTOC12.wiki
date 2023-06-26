@@ -1,9 +1,5 @@
-Welcome to the GTOC12 wiki!
 
-# Plan of Attack
-
-#  TODO
-
+# **In Work**
 ## Paul
 - [x] Shooting method using Keplerian dynamics
 - [ ] Add flyby after hitting planet
@@ -12,15 +8,66 @@ Welcome to the GTOC12 wiki!
 - [ ] Add local optimizer (using AutoDiff)
   - [ ] Minimize relative speed at impact
   - [ ] Add optimization of depart/arrive time 
-
+- [ ] Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on 
+  
 ## Nick
+- (Here's the paper I mentioned on shooting methods)[https://engineering.purdue.edu/people/kathleen.howell.1/Publications/Dissertations/2013_Pavlak.pdf]
 - [ ] Develop optimal control model for low-thrust arcs
 - [ ] Use optimal control model/low thrust to rendezvous with asteroid
-- [ ] 
+- [ ] Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on (see ideas below)
 
 ## Jeff
 - [ ] Check flyby model vs. GTOC reference model
+- [ ] Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on (see ideas below)
 
-# Someone (please)
+#  **TODO**
+# High priority
 - [ ] Get CI/CD test working
   - [ ] Add type stability test for all functions
+- [ ] Get a working asteroid rendezvous/return scenario working
+  - Launch
+  - Rendezvous
+    - Will need continuous thrust model
+  - Loiter
+  - Return
+  - Optional: planetary flyby
+  - Optional: local optimization
+- [ ] Verify scenario scoring
+- [ ] Local trajectory optimization
+    - See [this paper on Multi-Gravity Assist Low-Thrust Trajectory Optimization](https://www.researchgate.net/profile/Martin-Ozimek/publication/330533150_The_Low-thrust_Interplanetary_EXplorer_A_Medium-Fidelity_Algorithm_for_Multi-Gravity_Assist_Low-Thrust_Trajectory_Optimization/links/5c46900e92851c22a3870254/The-Low-thrust-Interplanetary-EXplorer-A-Medium-Fidelity-Algorithm-for-Multi-Gravity-Assist-Low-Thrust-Trajectory-Optimization.pdf)
+    - Pick a part to work on. Ideas:
+      - [ ] Lambert solver?
+      - [ ] Sims-Flanagan leg design (See Figure 3 and surrounding context)
+      - [ ] Normalized thrust model
+      - [ ] Types/functions for chaining together STMs/MTMs
+      - [ ] Note: no need for medium fidelity models
+      - [ ] Example NLP problem
+        - Find a good julia library to use for this
+  
+### Low priority
+- #### Optimization Problem stuff:
+
+    #### Dynamics
+    - [ ] Mining ship mass change
+
+    #### Objective function
+    - [ ] Implement merit function calculation
+    - [ ] Run a scenario with asteroid rendezvous/return
+    - [ ] Verify scoring vs. provided Verification Program
+    - [ ] Collected mass calculation
+    
+    #### Constraints
+    - [ ] Implement constraint checking
+    - [ ] Date range
+    - [ ] Earth hyperbolic excess velocity
+    - [ ] Minimum solar radius
+    - [ ] Asteroid revisit time
+    - [ ] Mining ship mass
+    - [ ] Max number of mining ships
+
+    ### Global Optimization
+    - Cross this bridge when we come to it
+
+  
+
+
