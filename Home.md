@@ -22,8 +22,8 @@
 
 #  **TODO**
 # High priority
-- [ ] Get CI/CD test working
-  - [ ] Add type stability test for all functions
+- [x] Get CI/CD test working
+  - [ ] ~~~Add type stability test for all functions~~~ Would require writing tests for individual functions
 - [ ] Get a working asteroid rendezvous/return scenario working
   - Launch
   - Rendezvous
