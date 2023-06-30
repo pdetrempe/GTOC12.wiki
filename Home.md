@@ -1,14 +1,18 @@
 
 # **In Work**
 ## Paul
+### High priority:
+- [ ] Clean up asteroid/TrajOpt mess on `hit_an_asteroid.jl`
+- [ ] Add local optimizer (using AutoDiff)
+  - [ ] Minimize relative speed at impact
+  - [ ] Add optimization of depart/arrive time 
+
+### Low priority:
 - [x] Shooting method using Keplerian dynamics
 - [ ] Add flyby after hitting planet
 - [x] Plot asteroid paths
 - [x] Hit an asteroid
 - [x] Lambert solver
-- [ ] Add local optimizer (using AutoDiff)
-  - [ ] Minimize relative speed at impact
-  - [ ] Add optimization of depart/arrive time 
 - [x] Read Low-thrust trajectory optimization paper below
 - [x] Example NLP problem
    - ~~~Find a good julia library to use for this~~~ Looks like TrajectoryOptimization.jl works well (enough, doesn't do variable time)
