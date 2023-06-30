@@ -5,13 +5,16 @@
 - [ ] Add flyby after hitting planet
 - [x] Plot asteroid paths
 - [x] Hit an asteroid
+- [x] Lambert solver
 - [ ] Add local optimizer (using AutoDiff)
   - [ ] Minimize relative speed at impact
   - [ ] Add optimization of depart/arrive time 
-- [ ] Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on 
-  
+- [x] Read Low-thrust trajectory optimization paper below
+- [x] Example NLP problem
+   - ~~~Find a good julia library to use for this~~~ Looks like TrajectoryOptimization.jl works well (enough, doesn't do variable time)
+    
 ## Nick
-- (Here's the paper I mentioned on shooting methods)[https://engineering.purdue.edu/people/kathleen.howell.1/Publications/Dissertations/2013_Pavlak.pdf]
+- [Here's the paper I mentioned on shooting methods](https://engineering.purdue.edu/people/kathleen.howell.1/Publications/Dissertations/2013_Pavlak.pdf)
 - [ ] Develop optimal control model for low-thrust arcs
 - [ ] Use optimal control model/low thrust to rendezvous with asteroid
 - [ ] Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on (see ideas below)
@@ -36,14 +39,13 @@
 - [ ] Local trajectory optimization
     - See [this paper on Multi-Gravity Assist Low-Thrust Trajectory Optimization](https://www.researchgate.net/profile/Martin-Ozimek/publication/330533150_The_Low-thrust_Interplanetary_EXplorer_A_Medium-Fidelity_Algorithm_for_Multi-Gravity_Assist_Low-Thrust_Trajectory_Optimization/links/5c46900e92851c22a3870254/The-Low-thrust-Interplanetary-EXplorer-A-Medium-Fidelity-Algorithm-for-Multi-Gravity-Assist-Low-Thrust-Trajectory-Optimization.pdf)
     - Pick a part to work on. Ideas:
-      - [ ] Lambert solver?
       - [ ] Sims-Flanagan leg design (See Figure 3 and surrounding context)
+          - Can probably using TrajectoryOptimization.jl for this
+          - Will need to have some good initial guess (first principals? do a little research)
       - [ ] Normalized thrust model
       - [ ] Types/functions for chaining together STMs/MTMs
-      - [ ] Note: no need for medium fidelity models
-      - [ ] Example NLP problem
-        - Find a good julia library to use for this
-  
+      - Note: no need for medium fidelity models
+
 ### Low priority
 - #### Optimization Problem stuff:
 
@@ -60,7 +62,7 @@
     - [ ] Implement constraint checking
     - [ ] Date range
     - [ ] Earth hyperbolic excess velocity
-    - [ ] Minimum solar radius
+    - [ ] Minimum solar radius. See Vallado algorithm 60
     - [ ] Asteroid revisit time
     - [ ] Mining ship mass
     - [ ] Max number of mining ships
