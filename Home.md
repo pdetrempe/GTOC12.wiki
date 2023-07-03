@@ -2,7 +2,7 @@
 # **In Work**
 ## Paul
 ### High priority:
-- [ ] Clean up asteroid/TrajOpt mess on `hit_an_asteroid.jl`
+
 - [ ] Add local optimizer (using AutoDiff)
   - [ ] Minimize relative speed at impact
   - [ ] Add optimization of depart/arrive time 
@@ -15,22 +15,28 @@
 - [x] Lambert solver
 - [x] Read Low-thrust trajectory optimization paper below
 - [x] Example NLP problem
-   - ~~~Find a good julia library to use for this~~~ Looks like TrajectoryOptimization.jl works well (enough, doesn't do variable time)
-    
+   - ~~Find a good julia library to use for this~~ Looks like TrajectoryOptimization.jl works well (enough, doesn't do variable time)
+- [x] Clean up asteroid/TrajOpt mess on `hit_an_asteroid.jl`
+
 ## Nick
 - [Here's the paper I mentioned on shooting methods](https://engineering.purdue.edu/people/kathleen.howell.1/Publications/Dissertations/2013_Pavlak.pdf)
-- [ ] Develop optimal control model for low-thrust arcs
+- [x] Develop optimal control model for low-thrust arcs
 - [ ] Use optimal control model/low thrust to rendezvous with asteroid
-- [ ] Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on (see ideas below)
+     - See if you can add an arc converting one of the impulsive DVs to your optimal control model for slowing down at the asteroid or departing/leaving for Earth
+- [x] Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on (see ideas below)
 
 ## Jeff
-- [ ] Check flyby model vs. GTOC reference model
-- [ ] Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on (see ideas below)
+- [x] Check flyby model vs. GTOC reference model
+- [ ] ~~Read Low-thrust trajectory optimization paper below and pick piece(s) to start working on (see ideas below)~~
+- [ ] Check `propagate_universal`, lambert solver and relevant support functions for possible speed up
+- [ ] Deprecate SPICE in favor of the problem orbital elements (planets on rails)
+
+
 
 #  **TODO**
 # High priority
 - [x] Get CI/CD test working
-  - [ ] ~~~Add type stability test for all functions~~~ Would require writing tests for individual functions
+  - [ ] ~~Add type stability test for all functions~~ Would require writing tests for individual functions
 - [ ] Get a working asteroid rendezvous/return scenario working
   - Launch
   - Rendezvous
